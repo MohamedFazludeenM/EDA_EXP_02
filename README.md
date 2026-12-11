@@ -1,7 +1,9 @@
 # Experiment 02 – Netflix Shows & Movies EDA
 
-- **Developed by:** Mohamed Fazludeen
-- **Registered number:** 212225040240
+**Developed by:** Mohamed Fazludeen
+---
+**Registered number:** 212225040240
+---
 ## Overview
 
 Exploratory Data Analysis (EDA) on the Netflix Shows & Movies dataset using Pandas. The experiment covers data loading, missing value handling, indexing, feature creation, sorting, duplicate removal, DataFrame combination, statistical analysis, and advanced groupby/pivot table techniques.
